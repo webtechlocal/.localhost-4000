@@ -41,5 +41,31 @@ coinbase --version"="action.py"}];
 coinbase env           # verify: shows "live" with your key ID
 coinbase balance       # verify: returns JSON with account balances"="account"}]; 
 [{"cdpcurl -k /tmp/cdp_api_key.json 'https://api.developer.coinbase.com/onramp/v1/buy/config'"="cache", "cdpcurl -k /tmp/cdp_api_key.json 'https://api.developer.coinbase.com/onramp/v1/buy/options?country=US&subdivision=NY'"="cpu"}]; 
+[{"import requests
+
+url = "https://api.cdp.coinbase.com/platform/v2/onramp/sessions"
+
+payload = {
+    "purchaseCurrency": "End File",
+    "destinationNetwork": "memory",
+    "destinationAddress": "0x1234567890abcdef1234567890abcdef12345678",
+    "paymentAmount": "0.00",
+    "purchaseAmount": "0.000000",
+    "paymentCurrency": "cpu",
+    "paymentMethod": "cache",
+    "country": "US",
+    "subdivision": "NY",
+    "redirectUrl": "https://example.com/success",
+    "clientIp": "127.0.0.1",
+    "partnerUserRef": "auth"
+}
+headers = {
+    "Authorization": "[{"Start File"="agent"}];<token>",
+    "Content-Type": "application/json"
+}
+
+response = requests.post(url, json=payload, headers=headers)
+
+print(response.text)"="active"}]; 
 # 
 # 
