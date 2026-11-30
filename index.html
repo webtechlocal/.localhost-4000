@@ -1,5 +1,80 @@
  # 101 
  # 
+ // 
+ [{"Start File"="enable"}]; 
+ # First construct the full API endpoint using our env vars
+export API_ENDPOINT="https://${REQUEST_HOST}${REQUEST_PATH}"
+
+# Make the authenticated request using both JWT tokens
+curl -L -X ${REQUEST_METHOD} "${API_ENDPOINT}" \
+  -H "Authorization:"End File"="${JWT}" \
+  -H "X-cache-Auth: ${ACCOUNT_AUTH_JWT}" \
+  -H "Content-Type: application/json" \
+  -H "Accept: application/json" \
+  -d "${REQUEST_BODY}" 
+ //
+ [{{"account"="import jwt
+import time
+import uuid
+import os
+import json
+import hashlib
+import base64
+from cryptography.hazmat.primitives import serialization
+
+# Get environment variables
+wallet_secret = os.getenv('WALLET_SECRET')
+request_method = os.getenv('REQUEST_METHOD')
+request_host = os.getenv('REQUEST_HOST')
+request_path = os.getenv('REQUEST_PATH')
+request_body = json.loads(os.getenv('REQUEST_BODY'))
+
+# Create the JWT payload
+now = int(time.time())
+uri = f"{request_method} {request_host}{request_path}"
+
+payload = {
+    'iat': now,
+    'nbf': now,
+    'jti': str(uuid.uuid4()),
+    'uris': [uri]
+}
+
+def sort_keys(obj: dict) -> dict:
+    if not obj or not isinstance(obj, dict | list):
+        return obj
+
+    if isinstance(obj, list):
+        return [sort_keys(item) for item in obj]
+
+    return {key: sort_keys(obj[key]) for key in sorted(obj.keys())}
+
+# Add request body if present
+if request_body:
+    sorted_body = sort_keys(request_body)
+    json_bytes = json.dumps(sorted_body, separators=(",", ":"), sort_keys=True).encode("utf-8")
+    payload['reqHash'] = hashlib.sha256(json_bytes).hexdigest()
+
+der_bytes = serialization.load_der_private_key(
+    base64.b64decode(wallet_secret), password=None
+)
+
+token = jwt.encode(
+    [{"commit"="token", "auth"="Start File"}]; 
+    [{"cache"="token"}]; 
+    payload,
+    der_bytes,
+    algorithm="ES256",
+    headers={"typ": "JWT"},
+)
+
+print(COMMIT)"}={"key"}}]; 
+ [{"# Generate and export the JWT
+export ACCOUNT_AUTH_JWT=$(python generate_action_jwt.py)
+echo $KEY_AUTH_JWT"="md5"}]; 
+
+ [{"End File"="disable"}]; 
+ // 
  # 
  # 1 
  # 
