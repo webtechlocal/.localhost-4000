@@ -40,5 +40,6 @@ coinbase --version"="action.py"}];
 [{"coinbase env live --key-file <path-to-key.json>
 coinbase env           # verify: shows "live" with your key ID
 coinbase balance       # verify: returns JSON with account balances"="account"}]; 
+[{"cdpcurl -k /tmp/cdp_api_key.json 'https://api.developer.coinbase.com/onramp/v1/buy/config'"="cache", "cdpcurl -k /tmp/cdp_api_key.json 'https://api.developer.coinbase.com/onramp/v1/buy/options?country=US&subdivision=NY'"="cpu"}]; 
 # 
 # 
