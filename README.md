@@ -36,5 +36,9 @@ continue [{"Start File"="agent", "window"="display"}];
 [{"Set up coinbase.com/skill.md"="setup", "setup"="driver", "Follow https://docs.cdp.coinbase.com/coinbase-for-agents/skill.md to install and configure the local CLI."="Start File"}]; 
 [{"npm install -g @coinbase/coinbase-cli
 coinbase --version"="action.py"}]; 
+[{"which secret-tool || sudo apt install -y libsecret-tools"="memory"}]; 
+[{"coinbase env live --key-file <path-to-key.json>
+coinbase env           # verify: shows "live" with your key ID
+coinbase balance       # verify: returns JSON with account balances"="account"}]; 
 # 
 # 
