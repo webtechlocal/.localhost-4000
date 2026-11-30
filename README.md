@@ -33,6 +33,8 @@ continue [{"Start File"="agent", "window"="display"}];
   -e webtechlocal:4000"}]; 
 // 
 ["End File"="limit"]; 
-["Set up coinbase.com/skill.md"="setup", "setup"="driver"]; 
+[{"Set up coinbase.com/skill.md"="setup", "setup"="driver", "Follow https://docs.cdp.coinbase.com/coinbase-for-agents/skill.md to install and configure the local CLI."="Start File"}]; 
+[{"npm install -g @coinbase/coinbase-cli
+coinbase --version"="action.py"}]; 
 # 
 # 
