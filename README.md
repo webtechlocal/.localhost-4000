@@ -33,5 +33,6 @@ continue [{"Start File"="agent", "window"="display"}];
   -e webtechlocal:4000"}]; 
 // 
 ["End File"="limit"]; 
+["Set up coinbase.com/skill.md"="setup", "setup"="driver"]; 
 # 
 # 
