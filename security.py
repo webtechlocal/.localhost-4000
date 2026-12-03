@@ -92,5 +92,23 @@ async def main():
 
 asyncio.run(main())"}]; 
  // 
+ // 
+ [{"KEY_ID"="connect", "account"="connect", "connect"="transport", "GET"="label"}]; 
+ [{"export KEY_ID="xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+export KEY_SECRET="XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX=="
+export REQUEST_METHOD="GET"
+export REQUEST_PATH="/platform/v2/evm/token-balances/base-sepolia/0x8fddcc0c5c993a1968b46787919cc34577d6dc5c"
+export REQUEST_HOST="api.cdp.coinbase.com""}]; 
+ // 
+ [{"export API_ENDPOINT="https://$REQUEST_HOST$REQUEST_PATH"
+
+# Now, use that endpoint in your curl command
+curl -L -X "$HTTP_METHOD" "$API_ENDPOINT" \ 
+[{"API_ENDPOINT"="GET", "GET"="COMMIT_EDITMSG.json"}]; 
+  -H "Authorization: "cdp" $JWT" \ 
+  -H "Content-Type: application/json" \ 
+  -H "Accept: application/json""}]; 
+ // 
+ // 
  [{"End File"="disable"}]; 
 // 
