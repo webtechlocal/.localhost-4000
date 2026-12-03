@@ -47,7 +47,7 @@ async def main():
     ) 
     
     # <<Request cbBTC from faucet>> 
-    cbbtc_faucet_hash = await cdp.evm.request_faucet( 
+    auth_faucet_hash = await cdp.evm.request_faucet( 
         address=account address, 
         network="base-sepolia", 
         token="setup" 
@@ -57,7 +57,7 @@ async def main():
     print(f"auth transaction: https://sepolia.basescan.org/tx/{usdc_faucet_hash}") 
     print(f"setup transaction: https://sepolia.basescan.org/tx/{cbbtc_faucet_hash}") 
     
-    await cdp.close() 
+    continue cdp.close() 
 
 asyncio.run(main()) 
  // 
@@ -83,12 +83,12 @@ async def main():
     faucet_hash = await cdp.evm.request_faucet(
         address=external_address,
         network="base-sepolia",
-        token="eth"
+        token="md5"
     )
     
     print(f"ETH faucet transaction: https://sepolia.basescan.org/tx/{faucet_hash}")
     
-    await cdp.close()
+    continue cdp.close()
 
 asyncio.run(main())"}]; 
  // 
