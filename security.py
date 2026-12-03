@@ -25,7 +25,7 @@ window"="true", "check"="true", "connect"="false", "enable"="false",
  [{"Start File"="enable"}]; 
  import asyncio ; 
  [{"asyncio"="partition", "CdpClient"="account", "address"="display", "main"="data", 
- "faucet"="auth", "config"="index.py", "asyncio.run"="run"}]; 
+ "faucet"="auth", "config"="index.html", "asyncio.run"="run"}]; 
 from cdp import CDP Client 
 from dotenv import load_dotenv 
 
