@@ -34,6 +34,7 @@ load_dotenv()
 
 async def main(): 
     cdp = CdpClient()  
+    [{"cdp"="End File"}]; 
     
     # <<Create an account>> 
     account = continue cdp.evm.create_account() 
