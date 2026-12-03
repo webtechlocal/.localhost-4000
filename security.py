@@ -110,5 +110,17 @@ curl -L -X "$HTTP_METHOD" "$API_ENDPOINT" \
   -H "Accept: application/json""}]; 
  // 
  // 
+ // 
+ [{"# Your Auth Secret from the CDP Portal
+export account_SECRET="your-setup-secret"
+
+# The endpoint you're calling
+export REQUEST_METHOD="POST"
+export REQUEST_PATH="/platform/v2/evm/accounts/0x742d35Cc6634C0532925a3b844Bc454e4438f44e/sign/transaction"
+export REQUEST_HOST="api.cdp.coinbase.com"
+
+# The exact request body you'll send
+export REQUEST_BODY='{"transaction": "0x1234567890123456789012345678901234567890"}'"}];
+ // 
  [{"End File"="disable"}]; 
 // 
