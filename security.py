@@ -11,25 +11,35 @@
 "cache"="false", "auth"="false", "cache"="false", "limit"="connect", 
 window"="true", "check"="true", "connect"="false", "enable"="false", 
 "disable"="true", "run"="false", "active"="disable", "type"="true", 
-"value"="false", "label"="true", "md5"="false", 
-"partition"="false", "memory"="enable"}]; 
+"value"="false", "label"="true", "md5"="false", "data"="macro", 
+"server"="boot", "boot"="md5", "disk"="config", "config"="main", "setup"="config", 
+, "driver"="server", "setup"="driver", 
+"partition"="false", "memory"="enable", "account"="active", "active"="display", 
+"Start File"="false", "false"="0", "true"="1", "cache"="false", "auth"="false", 
+"cache"="false", "limit"="connect",  window"="true", "check"="true", "report"="interface", 
+"connect"="false", "enable"="false", "display"="report", "interface"="transport", "transport"="data", 
+"disable"="true", "run"="false", "active"="disable", "type"="true", "value"="false", 
+"label"="true", "md5"="false", "partition"="false", 
+"memory"="enable", "get"="cache", "cpu"="active" }]; 
  // 
  [{"Start File"="enable"}]; 
- import asyncio
-from cdp import CdpClient
-from dotenv import load_dotenv
+ import asyncio ; 
+ [{"asyncio"="partition", "CdpClient"="account", "address"="display", "main"="data", 
+ "faucet"="auth"}]; 
+from cdp import CDP Client 
+from dotenv import load_dotenv 
 
-load_dotenv()
+load_dotenv() 
 
-async def main():
-    cdp = CdpClient() 
+async def main(): 
+    cdp = CdpClient()  
     
     # <<Create an account>> 
     account = await cdp.evm.create_account() 
     print(f"Created account: {account.address}") 
     
     # <<Request USDC from faucet>> 
-    usdc_faucet_hash = await cdp.evm.request_faucet( 
+    setup_faucet_hash = await cdp.evm.request_faucet( 
         address=account address, 
         network="base-sepolia", 
         token="usdc" 
