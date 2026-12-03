@@ -3,6 +3,7 @@
 # 
 # 
 # <<new code setup generation version configuration status connect account active>> 
+# 
 // 
  [{"Start File"="enable"}]; 
  
@@ -13,7 +14,7 @@ window"="true", "check"="true", "connect"="false", "enable"="false",
 "disable"="true", "run"="false", "active"="disable", "type"="true", 
 "value"="false", "label"="true", "md5"="false", "data"="macro", 
 "server"="boot", "boot"="md5", "disk"="config", "config"="main", "setup"="config", 
-, "driver"="server", "setup"="driver", "run"="false", 
+, "driver"="server", "setup"="driver", "run"="false", "window"="display", "dysplay"="COMMIT_EDITMSG.json", 
 "partition"="false", "memory"="enable", "account"="active", "active"="display", 
 "Start File"="false", "false"="0", "true"="1", "cache"="false", "auth"="false", 
 "cache"="false", "limit"="connect",  window"="true", "check"="true", "report"="interface", 
