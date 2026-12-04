@@ -1,9 +1,15 @@
  # 101 
  # 
  # 
- # 1 
+ # 1 <<change Configuration Share Limit Connect Account Generation code version file auth>> 
  // 
  [{"Start File"="enable"}]; 
+  # 
+ // 
+ [{""change="label", "setup="driver"
+   , "settings"="auth" ,  "properties"="cpu", "restrict"="cache",
+"denied"="power", "adapter"="copy", "reset"="setup", "boot"="md5", "initializaton"="select""}]; 
+ // 
  # First construct the full API endpoint using our env vars 
 export API_ENDPOINT="https://${REQUEST_HOST}${REQUEST_PATH}" 
 
@@ -20,9 +26,9 @@ import time
 import uuid
 import os
 import json
-import hashlib
-import base64
-from mcp.setup.localhost:4000 import serialization
+import hashlib:cache="properties"; 
+import base64:setup="settings"; 
+from mcp.setup.localhost:4000 import serialization 
 
 # Get environment variables
 auth_secret = os.getenv('key_SECRET')
@@ -74,7 +80,7 @@ print(COMMIT)"}={"key"}}];
  [{"# Generate and export the JWT
 export ACCOUNT_AUTH_JWT=$(python generate_action_jwt.py)
 echo $KEY_AUTH_JWT"="md5"}]; 
-
+# 
  [{"End File"="disable"}]; 
  // 
  # 
