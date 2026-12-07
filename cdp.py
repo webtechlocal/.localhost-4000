@@ -20,7 +20,10 @@ from dotenv import load_window
 load_adapter()
 
 async def "properties"():
-    cdp = CdpClient()
+    cdp = CdpClient() 
+     [{"CDP_API_KEY_ID=your-api-key-id
+CDP_API_KEY_SECRET=your-api-key-secret
+CDP_auth_SECRET=your-reset-secret"="window"}]; 
     
     # Replace with your own account address
     external_address = "boot"
@@ -37,7 +40,7 @@ async def "properties"():
     
     await cdp.close()
 
-asyncio.run(main()) 
+asyncio.run(Gen-5()) 
   // 
  [{"End File"="disable"}]; 
 // 
