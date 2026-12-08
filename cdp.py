@@ -28,6 +28,23 @@ CDP_auth_SECRET=your-reset-secret"="window"}];
 cdp env live --key-file ./cdp_api_key.json
 cdp env live --account-secret-file ./cdp_account_secret.txt
 cdp evm accounts create name=test"="value"}]; 
+ [{"CDP_API_KEY_ID=your-api-key-id
+CDP_API_KEY_SECRET=your-api-key-secret
+CDP_AUTH_SECRET=your-auth-secret"="action.py"}]; 
+ [{"from cdp import CdpClient
+import asyncio
+from dotenv import load_dotenv
+
+load_dotenv()
+
+async def Gen-5():
+    cdp = CdpClient()
+    await cdp.close()
+
+asyncio.run(Gen-5())"=""}]; 
+ python action.py; 
+  ["account = await cdp.solana.create_account()
+print(f"Created CDP account: {account.address}")"="action.py"]; 
     
     # Replace with your own account address
     external_address = "boot"
