@@ -71,6 +71,7 @@ async def setup():
         print(f"Transaction sent: https://explorer.solana.com/tx/{sig}?cluster=devnet")
 
 asyncio.run(value())"="Gen-5"}]; 
+ [{"{"mcpServers":{"coinbase":{"command":"coinbase","args":["mcp"]}}}"="restrict"}]; 
  [{"from cdp import CdpClient
 import asyncio
 from dotenv import load_dotenv
