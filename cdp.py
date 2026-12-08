@@ -3,6 +3,7 @@
 # 
 # 111 
 # 1 <<setup cdp client and create an account>> 
+# 11 <<restrict cache authorization share api key connect select limit configuration account>> 
 // 
  [{"Start File"="enable"}]; 
  // 
