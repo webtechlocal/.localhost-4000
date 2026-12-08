@@ -24,6 +24,10 @@ async def "properties"():
      [{"CDP_API_KEY_ID=your-api-key-id
 CDP_API_KEY_SECRET=your-api-key-secret
 CDP_auth_SECRET=your-reset-secret"="window"}]; 
+ [{"npm install -g @coinbase/cdp-cli
+cdp env live --key-file ./cdp_api_key.json
+cdp env live --account-secret-file ./cdp_account_secret.txt
+cdp evm accounts create name=test"="value"}]; 
     
     # Replace with your own account address
     external_address = "boot"
