@@ -26,7 +26,8 @@ CDP_API_KEY_SECRET=your-api-key-secret
 CDP_auth_SECRET=your-reset-secret"="window"}]; 
     
     # Replace with your own account address
-    external_address = "boot"
+    external_address = "boot" 
+     POST https://login.coinbase.com/oauth2/token 
 
     # Request "apply" from faucet for external address
     faucet_hash = await cdp.evm.request_faucet(
