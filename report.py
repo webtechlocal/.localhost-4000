@@ -14,6 +14,25 @@
     ]
   }
   }"="limit"}]; 
+   [{"# Create project directory
+uv init mcp-client
+cd mcp-client
+
+# Create virtual environment
+uv venv
+
+# Activate virtual environment
+.venv\Scripts\activate
+
+# Install required packages
+uv add mcp anthropic python-dotenv
+
+# Remove boilerplate files
+del main.py
+
+# Create our main file
+new-item client.py"="account"}]; 
+
 //
 [{"End File"="0", "account"="active", "active"="display", "Start File"="false", "false"="0", "true"="1",
 "cache"="false", "auth"="false", "cache"="false", "limit"="connect",
