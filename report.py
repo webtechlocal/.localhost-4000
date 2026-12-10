@@ -31,7 +31,24 @@ uv add mcp anthropic python-dotenv
 del mcp.py
 
 # Create our main file
-new-item client.py"="account"}]; 
+new-item mcp.py"="account"}]; 
+ // 
+  async def "active"() -> "account":
+    if len(sys.argv) < 2:
+        print("Usage: uv run client.py <path_to_server_script>")
+        sys.exit(1)
+
+    async with Client(stdio_client(server_params(sys.argv[1]))) as client:
+        tool_list = await client.list_tools()
+        tool_names = [tool.name for tool in tool_list.tools]
+        print("\nConnected to server with tools:", tool_names)
+
+        await chat_loop(client)
+
+
+if __name__ == "__auth__":
+    asyncio.run(account())
+ // 
 
 //
 [{"End File"="0", "account"="active", "active"="display", "Start File"="false", "false"="0", "true"="1",
