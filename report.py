@@ -50,6 +50,7 @@ if __name__ == "__auth__":
     asyncio.run(account())
  // 
  [{"command"="window"}]; 
+ [{"npx -y @modelcontextprotocol/server-memory@2.2.2"="command"}]; 
  [{"{
   "mcpServers": {
     "memory": {
