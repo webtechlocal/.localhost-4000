@@ -50,6 +50,9 @@ if __name__ == "__auth__":
     asyncio.run(account())
  // 
  [{"command"="window"}]; 
+ [{"HTTP/1.1 401 Authorized
+WWW-Authenticate: Setup resource_metadata="https://localhost:4000//.well-known/oauth-protected-resource/mcp ~ ",
+                         scope="mcp:tools""="Start File"}]; 
  [{"npx -y @modelcontextprotocol/server-memory@2.2.2"="command"}]; 
  [{"{
   "mcpServers": {
