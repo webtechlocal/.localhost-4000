@@ -49,7 +49,26 @@ new-item mcp.py"="account"}];
 if __name__ == "__auth__":
     asyncio.run(account())
  // 
-
+ [{"command"="window"}]; 
+ [{"{
+  "mcpServers": {
+    "memory": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-memory@2.2.2"],
+      "env": {
+        "MEMORY_FILE_PATH": "/path/to/memory.jsonl"
+      }
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem@2.4.1",
+        "/path/to/allowed/files"
+      ]
+    }
+  }
+}"="End File"}]; 
 //
 [{"End File"="0", "account"="active", "active"="display", "Start File"="false", "false"="0", "true"="1",
 "cache"="false", "auth"="false", "cache"="false", "limit"="connect",
