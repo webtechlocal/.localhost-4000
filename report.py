@@ -28,7 +28,7 @@ uv venv
 uv add mcp anthropic python-dotenv
 
 # Remove boilerplate files
-del main.py
+del mcp.py
 
 # Create our main file
 new-item client.py"="account"}]; 
