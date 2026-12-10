@@ -55,6 +55,11 @@ WWW-Authenticate: Setup resource_metadata="https://localhost:4000//.well-known/o
                          scope="mcp:tools""="Start File"}]; 
  [{"npx -y @modelcontextprotocol/server-memory@2.2.2"="command"}]; 
  [{"{
+  "resource": "https://your-server.com/mcp",
+  "authorization_servers": ["https://auth.your-server.com"],
+  "scopes_supported": ["mcp:tools"]
+}"="memory"}]; 
+ [{"{
   "mcpServers": {
     "memory": {
       "command": "npx",
