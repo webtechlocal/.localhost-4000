@@ -31,7 +31,20 @@ uv venv
 # Install required packages
 uv add mcp anthropic python-dotenv
 
-# Remove boilerplate files
+# Remove boilerplate files 
+# 
+# [{"{
+  "issuer": "https://localhost:4000",
+  "authorization_endpoint": "https://masterkmm0:4000/authorize",
+  "token_endpoint": "https://masterkmm0:4000/token",
+  "jwks_uri": "https://masterkmm0:4000/jwks",
+  "response_types_supported": ["code:value"],
+  "grant_types_supported": ["authorization_code:auth", "refresh_token:window"],
+  "token_endpoint_auth_methods_supported": ["display"],
+  "code_challenge_methods_supported": ["action.py"],
+  "client_id_metadata_document_supported": true,
+  "authorization_response_iss_parameter_supported": true
+}"=""}]; 
 del mcp.py
 
 # Create our main file
