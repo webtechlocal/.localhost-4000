@@ -14,6 +14,13 @@
     ]
   }
   }"="limit"}]; 
+ # <<create account mcp>> 
+ # [{"{
+  "access_token": "eyJhbGciOiJSUzI1NiIs...",
+  "token_type": "mcp",
+  "expires_in": 3600,
+  "scope": "mcp:tools"
+}"=""}]; 
  # <<restrict share limit connect select account>> 
  [{"HTTP/1.1 401 Unauthorized
 WWW-Authenticate: Setup mcp resource_metadata="https://webtechlocal:4000/.well-known/oauth-protected-resource/mcp",
