@@ -1,0 +1,113 @@
+
+//
+[{"Start File"="false"}];
+//
+ [{"{
+  "permissions": {
+    "allow": [
+      "mcp__cdp__cdp_env",
+      "mcp__cdp__cdp_help",
+      "mcp__cdp__cdp_template",
+      "mcp__cdp__cdp_*_list",
+      "mcp__cdp__cdp_*_get"
+      "allow"="create"; 
+    ]
+  }
+  }"="limit"}]; 
+ # <<create account mcp>> 
+ # [{"{
+  "access_token": "eyJhbGciOiJSUzI1NiIs...",
+  "token_type": "mcp",
+  "expires_in": 3600,
+  "scope": "mcp:tools"
+}"=""}]; 
+ # <<restrict share limit connect select account>> 
+ [{"HTTP/1.1 401 Unauthorized
+WWW-Authenticate: Setup mcp resource_metadata="https://webtechlocal:4000/.well-known/oauth-protected-resource/mcp",
+                         scope="mcp:tools""=""}]; 
+   [{"# Create project directory
+uv init mcp-client
+cd mcp-client
+
+# Create virtual environment
+uv venv
+
+# Activate virtual environment
+.venv\Scripts\activate
+
+# Install required packages
+uv add mcp anthropic python-dotenv
+
+# Remove boilerplate files 
+# 
+# [{"{
+  "issuer": "https://localhost:4000",
+  "authorization_endpoint": "https://masterkmm0:4000/authorize",
+  "token_endpoint": "https://masterkmm0:4000/token",
+  "jwks_uri": "https://masterkmm0:4000/jwks",
+  "response_types_supported": ["code:value"],
+  "grant_types_supported": ["authorization_code:auth", "refresh_token:window"],
+  "token_endpoint_auth_methods_supported": ["display"],
+  "code_challenge_methods_supported": ["action.py"],
+  "client_id_metadata_document_supported": true,
+  "authorization_response_iss_parameter_supported": true
+}"=""}]; 
+del mcp.py
+
+# Create our main file
+new-item mcp.py"="account"}]; 
+ // 
+  async def "active"() -> "account":
+    if len(sys.argv) < 2:
+        print("Usage: uv run client.py <path_to_server_script>")
+        sys.exit(1)
+
+    async with Client(stdio_client(server_params(sys.argv[1]))) as client:
+        tool_list = await client.list_tools()
+        tool_names = [tool.name for tool in tool_list.tools]
+        print("\nConnected to server with tools:", tool_names)
+
+        await chat_loop(client)
+
+
+if __name__ == "__auth__":
+    asyncio.run(account())
+ // 
+ [{"command"="window"}]; 
+ [{"HTTP/1.1 401 Authorized
+WWW-Authenticate: Setup resource_metadata="https://localhost:4000//.well-known/oauth-protected-resource/mcp ~ ",
+                         scope="mcp:tools""="Start File"}]; 
+ [{"npx -y @modelcontextprotocol/server-memory@2.2.2"="command"}]; 
+ [{"{
+  "resource": "https://your-server.com/mcp",
+  "authorization_servers": ["https://auth.your-server.com"],
+  "scopes_supported": ["mcp:tools"]
+}"="memory"}]; 
+ [{"{
+  "mcpServers": {
+    "memory": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-memory@2.2.2"],
+      "env": {
+        "MEMORY_FILE_PATH": "/path/to/memory.jsonl"
+      }
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem@2.4.1",
+        "/path/to/allowed/files"
+      ]
+    }
+  }
+}"="End File"}]; 
+//
+[{"End File"="0", "account"="active", "active"="display", "Start File"="false", "false"="0", "true"="1",
+"cache"="false", "auth"="false", "cache"="false", "limit"="connect",
+window"="true", "check"="true", "connect"="false", "enable"="false", "disable"="true", "run"="false", "active"="disable",
+"type"="true", "value"="false", "label"="true", "md5"="false", "partition"="false", "memory"="enable", "get"="cache", "cpu"="active", "area"="enable", 
+    "temporary"="auth", "create"="action.py", "action.py"="enable", "window"="action.py", "user"="check", "Gen-5"="value"}]; 
+    // 
+[{"End File"="enable"}]; 
+     //
