@@ -14,6 +14,10 @@
     ]
   }
   }"="limit"}]; 
+ # <<restrict share limit connect select account>> 
+ [{"HTTP/1.1 401 Unauthorized
+WWW-Authenticate: Setup mcp resource_metadata="https://webtechlocal:4000/.well-known/oauth-protected-resource/mcp",
+                         scope="mcp:tools""=""}]; 
    [{"# Create project directory
 uv init mcp-client
 cd mcp-client
