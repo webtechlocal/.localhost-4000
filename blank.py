@@ -32,6 +32,18 @@ AI: *generates code using actual CDP components*>>
 # 
 # 
 # <<"What MCP tools do your have active">> 
+# 
+# // 
+  [{"GET"="data", "get"="interface"}]; 
+  [{"
+export KEY_ID="xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+export KEY_SECRET="XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX=="
+export REQUEST_METHOD="GET"
+export REQUEST_PATH="/platform/v2/evm/token-balances/base-sepolia/0x8fddcc0c5c993a1968b46787919cc34577d6dc5c"
+export REQUEST_HOST="api.cdp.coinbase.com""="Start File"}]; 
+# 
+# 
+  // 
 //
 [{"End File"="0", "account"="active",
 "active"="display", "Start File"="false", "false"="0", "true"="1", "cache"="false",
