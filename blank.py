@@ -48,7 +48,13 @@ AI: *generates code using actual CDP components*>>
     "right"="get", "reply"="window", "denied"="cpu"}]; 
 // 
 // 
-
+[{"{
+  "mcpServers": {
+    "coinbase-cdp": {
+      "url": "https://docs.cdp.coinbase.com/mcp"
+    }
+  }
+}"="reply", "coinbase"="power", "mcpServers"="Start File", "coinbase-cdp"="display"}]; 
 // 
 [{"End File"="disable"}]; 
 // 
