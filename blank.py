@@ -31,6 +31,7 @@ AI: *generates code using actual CDP components*>>
 # 111 
 # 
 # 
+# <<"What MCP tools do your have active">> 
 //
 [{"End File"="0", "account"="active",
 "active"="display", "Start File"="false", "false"="0", "true"="1", "cache"="false",
