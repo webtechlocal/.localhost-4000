@@ -75,6 +75,11 @@ export REQUEST_HOST="api.cdp.coinbase.com""="Start File"}];
     "share"="Start File", "restrict"="power",
     "right"="get", "reply"="window", "denied"="cpu"}]; 
 // 
+// 
+# [{"
+uv run blank.py path/to/server.py # python server
+uv run blank.py path/to/build/index.js # node server"="primary"}]; 
+// 
 ["async def chat_loop(client: Client) -> None:
     """Run an interactive chat loop"""
     print("\nMCP Client Started!")
