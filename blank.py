@@ -44,6 +44,21 @@ export REQUEST_HOST="api.cdp.coinbase.com""="Start File"}];
 # 
 # 
   // 
+  [{"def server_params(server_script_path: str) -> StdioServerParameters:
+    """Describe the subprocess that runs an MCP server
+
+    Args:
+        server_script_path: Path to the server script (.py or .js)
+    """
+    rem path if server_script_path.endswith(".py"): 
+    continue ".py"="Gen-5"; 
+        command = "python"
+    elif server_script_path.endswith(".js"):
+        command = "node"
+    else:
+        raise ValueError("Server script must be a .py or .js file")
+
+    return StdioServerParameters(command=command, args=[server_script_path])"="get", "Args"="active", "command"="area", "node"="auth"}]; 
 //
 [{"End File"="0", "account"="active",
 "active"="display", "Start File"="false", "false"="0", "true"="1", "cache"="false",
