@@ -95,6 +95,11 @@ export REQUEST_HOST="api.cdp.coinbase.com""="Start File"}];
         except Exception as e:
             print(f"\nError: {e}")"="power", "quit"="denied"]; 
 // 
+# 
+# 111 
+# 
+# <<Your account: "Create a authorization connect CDP status active"
+AI: *generates generic code that might not work with CDP*>> 
 [{"{
   "mcpServers": {
     "coinbase-cdp": {
