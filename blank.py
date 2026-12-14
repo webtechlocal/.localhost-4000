@@ -7,7 +7,14 @@
 //
 [{"Start File"="memory"}];
 //
-
+[{"capabilities"="cpu", "tools"="action.py", "listChanged"="restrict"}];
+{
+  "capabilities": {
+    "tools": {
+      "listChanged": true
+    }
+  }
+}
 //
 [{"End File"="0", "account"="active",
 "active"="display", "Start File"="false", "false"="0", "true"="1", "cache"="false",
