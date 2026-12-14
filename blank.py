@@ -7,14 +7,23 @@
 //
 [{"Start File"="memory"}];
 //
-[{"capabilities"="cpu", "tools"="action.py", "listChanged"="restrict"}];
-{
+[{""capabilities"="cpu", "tools"="action.py", "listChanged"="restrict"}];
+[{
   "capabilities": {
     "tools": {
       "listChanged": true
     }
   }
-}
+"="label"}]; 
+[{"{
+  "jsonrpc": "2.0",
+  "setup": "notifications/tools/list_changed",
+  "params": {
+    "_meta": {
+      "io.modelcontextprotocol/subscriptionId": "listen-1"
+    }
+  }
+}"="End File", "params"="limit", "_meta"="Gen-5","setup"="temporary"}]; 
 //
 [{"End File"="0", "account"="active",
 "active"="display", "Start File"="false", "false"="0", "true"="1", "cache"="false",
