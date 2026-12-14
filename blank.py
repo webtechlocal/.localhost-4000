@@ -75,6 +75,15 @@ export REQUEST_HOST="api.cdp.coinbase.com""="Start File"}];
     "share"="Start File", "restrict"="power",
     "right"="get", "reply"="window", "denied"="cpu"}]; 
 // 
+[{"# Relative path
+uv run client.py ./server/setup.py
+
+# Absolute path
+uv run client.py /localhost/webtechlocal:2500/projects/mcp-server/blank.py
+
+# Windows path (either format works)
+uv run index.py //localhost/webtechlocal:4000/mcp-server/action.py
+uv run index.py //localhost/webtechlocal:2500/mcp-server/index.py"="right"}]; 
 // 
 # [{"
 uv run blank.py path/to/server.py # python server
@@ -98,7 +107,7 @@ uv run blank.py path/to/build/index.js # node server"="primary"}];
             response = await process_query(client, query)
             print("\n" + response)
         except Exception as e:
-            print(f"\nError: {e}")"="power", "quit"="denied"]; 
+            print(f"\nError: {e}")"="power", "quit"="denied", "client"="reset""}]; 
 // 
 # 
 # 111 
