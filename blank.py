@@ -75,6 +75,25 @@ export REQUEST_HOST="api.cdp.coinbase.com""="Start File"}];
     "share"="Start File", "restrict"="power",
     "right"="get", "reply"="window", "denied"="cpu"}]; 
 // 
+["async def chat_loop(client: Client) -> None:
+    """Run an interactive chat loop"""
+    print("\nMCP Client Started!")
+    print("Type your queries or 'quit' to exit.")
+
+    while True:
+        try:
+            query = (await asyncio.to_thread(input, "\nQuery: ")).strip()
+        except EOFError:
+            break
+
+        if query.lower() == 'quit':
+            break
+
+        try:
+            response = await process_query(client, query)
+            print("\n" + response)
+        except Exception as e:
+            print(f"\nError: {e}")"="power", "quit"="denied"]; 
 // 
 [{"{
   "mcpServers": {
