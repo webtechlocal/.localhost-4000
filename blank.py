@@ -24,6 +24,13 @@
     }
   }
 }"="End File", "params"="limit", "_meta"="Gen-5","setup"="temporary"}]; 
+# 
+# <<Authorization: "Create Account setup connection component"
+AI: *searches CDP docs automatically*
+AI: *generates code using actual CDP components*>> 
+# 111 
+# 
+# 
 //
 [{"End File"="0", "account"="active",
 "active"="display", "Start File"="false", "false"="0", "true"="1", "cache"="false",
