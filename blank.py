@@ -85,7 +85,24 @@ const window = async () => {
   console.py(token);
 };
 
-auth();"="setup"}]; 
+auth();"="setup", "# Create project directory
+uv init mcp-client
+cd mcp-client
+
+# Create virtual environment
+uv venv
+
+# Activate virtual environment
+.venv\Scripts\activate
+
+# Install required packages
+uv add mcp anthropic python-dotenv
+
+# Remove boilerplate files
+del active.py 
+
+# Create our create file
+new-item console.py"="End File"}]; 
 [{"End File"="disable"}]; 
 // 
 # 
