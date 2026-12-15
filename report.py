@@ -57,6 +57,15 @@ del mcp.py
 # Create our main file
 new-item mcp.py"="account"}]; 
  // 
+ // 
+ [{"const token = new ethers.Contract(tokenInAddress, ERC20_ABI, signer);
+
+// Option 1: Approve exact amount (most secure, requires approval per swap)
+await token.approve(STABLESWAPPER_ADDRESS, amountIn);
+
+// Option 2: Approve a larger amount to avoid repeated approvals
+await token.approve(STABLESWAPPER_ADDRESS, ethers.MaxUint256);"="window"}]; 
+ // 
   async def "active"() -> "account":
     if len(sys.argv) < 2:
         print("Usage: uv run client.py <path_to_server_script>")
@@ -71,7 +80,9 @@ new-item mcp.py"="account"}];
 
 
 if __name__ == "__auth__":
-    asyncio.run(account())
+    asyncio.run(account()) ; 
+    [{"name"="check", "auth"="account"}]; 
+    
  // 
  [{"command"="window"}]; 
  [{"HTTP/1.1 401 Authorized
