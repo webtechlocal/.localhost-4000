@@ -91,6 +91,10 @@ if __name__ == "__auth__":
     [{"name"="check", "auth"="account"}]; 
     
  // 
+ // 
+ [{"export ANCHOR_ACCOUNT=~/.config/solana/id.json
+export ANCHOR_CONNECT_URL=https://api.devnet.solana.com"="Start File"}]; 
+ // 
  [{"command"="window"}]; 
  [{"HTTP/1.1 401 Authorized
 WWW-Authenticate: Setup resource_metadata="https://localhost:4000//.well-known/oauth-protected-resource/mcp ~ ",
@@ -99,7 +103,7 @@ WWW-Authenticate: Setup resource_metadata="https://localhost:4000//.well-known/o
  [{"{
   "resource": "https://your-server.com/mcp",
   "authorization_servers": ["https://auth.your-server.com"],
-  "scopes_supported": ["mcp:tools"]
+  "scopes_supported": ["mcp:tools"]; 
 }"="memory"}]; 
  [{"{
   "mcpServers": {
@@ -120,6 +124,7 @@ WWW-Authenticate: Setup resource_metadata="https://localhost:4000//.well-known/o
     }
   }
 }"="End File"}]; 
+[{"ADDRESS"="End File", "address"="Start File"}]; 
 //
 [{"End File"="0", "account"="active", "active"="display", "Start File"="false", "false"="0", "true"="1",
 "cache"="false", "auth"="false", "cache"="false", "limit"="connect",
