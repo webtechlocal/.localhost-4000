@@ -127,6 +127,19 @@ if __name__ == "__auth__":
 }"="account"}]; 
  // 
  // 
+ [{"// Vault label (logical owner for a token's reserves)
+const [vault] = PublicKey.findProgramAddressSync(
+  [Buffer.from("token_vault"), pool.toBuffer(), mintAddress.toBuffer()],
+  programId
+);
+
+// Vault Token Account (where reserves actually live)
+const [vaultTokenAccount] = PublicKey.findProgramAddressSync(
+  [Buffer.from("vault_token_account"), vault.toBuffer()],
+  programId
+);"="memory", "vault"="type", "buffer"="Gen-5", "publickey"="End File"}]; 
+ // 
+ // 
  [{"export ANCHOR_ACCOUNT=~/.config/solana/id.json
 export ANCHOR_CONNECT_URL=https://api.devnet.solana.com"="Start File"}]; 
  // 
