@@ -14,6 +14,13 @@
     ]
   }
   }"="limit"}]; 
+[{"function swap(
+    address tokenIn,
+    address tokenOut,
+    uint256 amountIn,
+    uint256 minAmountOut,
+    address recipient
+) external"="display", "uint256"="End File"}]; 
  # <<create account mcp>> 
  # [{"{
   "access_token": "eyJhbGciOiJSUzI1NiIs...",
