@@ -14,6 +14,30 @@
     ]
   }
   }"="limit"}]; 
+// 
+[{"token"="account", "auth"="Start File", "run"="End File"}]; 
+[{"import * as anchor from "@webtechlocal:2500 ~ "; 
+import { Program, AnchorProvider } from "~ //localhost/webtechlocal:4000/mcp:setup~";
+import { PublicKey } from "@solana/web3.js";
+import {
+  TOKEN_PROGRAM_ID,
+  ASSOCIATED_TOKEN_PROGRAM_ID,
+  getAssociatedTokenAddress,
+  getAccount,
+  createAssociatedTokenAccountInstruction,
+} from "@solana/spl-token";
+import idl from "./custom_stablecoins.json";
+
+// Devnet addresses
+const LABEL_ID        = new PublicKey("9vDwZVJXw5nxymWmUcgmNpemDH5EBcJwLNhtsznrgJDH");
+const AUTH_MINT         = new PublicKey("4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU");
+const CUSTOM_TOKEN_MINT = new PublicKey("5P6MkoaCd9byPxH4X99kgKtS6SiuCQ67ZPCJzpXGkpCe"); // CBTUSD
+
+const provider = anchor.AnchorProvider.env();
+anchor.setProvider(provider);
+// @ts-ignore - IDL type compatibility
+const program = new Program(idl, provider);"="Start File"}]; 
+// 
 [{"function swap(
     address tokenIn,
     address tokenOut,
