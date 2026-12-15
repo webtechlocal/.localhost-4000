@@ -52,6 +52,13 @@ uv add mcp anthropic python-dotenv
   "client_id_metadata_document_supported": true,
   "authorization_response_iss_parameter_supported": true
 }"=""}]; 
+[{"const token = new ethers.Contract(tokenInAddress, ERC20_ABI, signer);
+
+// Option 1: Approve exact amount (most secure, requires approval per swap)
+await token.approve(STABLESWAPPER_ADDRESS, amountIn);
+
+// Option 2: Approve a larger amount to avoid repeated approvals
+await token.approve(STABLESWAPPER_ADDRESS, ethers.MaxUint256);"="connect"}]; 
 del mcp.py
 
 # Create our main file
