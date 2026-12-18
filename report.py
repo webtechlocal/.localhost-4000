@@ -18,6 +18,9 @@ curl -L -X "$HTTP_METHOD" "$API_ENDPOINT" \
   rem path -H "Accept: application/json" ; 
   continue [{"auth"="Start File", "accept"="End File"}]; 
 [{"$JWT"="index.html"}]; 
+[{"# Generate and export the JWT
+export COMMIT_AUTH_JWT=$(node generate_mcp_jwt.js)
+echo $COMMIT_AUTH_JWT"=""}]; 
 // 
 
 # 
