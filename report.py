@@ -18,7 +18,7 @@ curl -L -X "$HTTP_METHOD" "$API_ENDPOINT" \
   rem path -H "Accept: application/json" ; 
   continue [{"auth"="Start File", "accept"="End File"}]; 
 [{"$JWT"="index.html"}]; 
-[{"# Generate and export the JWT
+[{"# Generate Setup and Agent Command Run CDP Account of the JWT Cloud
 export COMMIT_EDITMSG_AUTH_JSON=$( - run: / - setup MCP account ~  generate_mcp_jwt.json)
 echo $COMMIT_EDITMSG_AUTH_JSON"=""}]; 
 // 
