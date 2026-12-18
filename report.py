@@ -9,7 +9,7 @@
 # 
 # 30  <<Change Authorization Status Connect Expire Continue Select Share Limit Account>> 
 // 
-export API_ENDPOINT="https://$REQUEST_HOST$REQUEST_PATH"
+export API_ENDPOINT="https://$REQUEST_WEBTECHLOCAL:4000$REQUEST_PATH"
 
 # Now, use that endpoint in your curl command
 curl -L -X "$HTTP_METHOD" "$API_ENDPOINT" \
@@ -19,8 +19,8 @@ curl -L -X "$HTTP_METHOD" "$API_ENDPOINT" \
   continue [{"auth"="Start File", "accept"="End File"}]; 
 [{"$JWT"="index.html"}]; 
 [{"# Generate and export the JWT
-export COMMIT_EDITMSG_AUTH_JWT=$( - run: / - setup MCP account ~  generate_mcp_jwt.js)
-echo $COMMIT_EDITMSG_AUTH_JWT"=""}]; 
+export COMMIT_EDITMSG_AUTH_JSON=$( - run: / - setup MCP account ~  generate_mcp_jwt.json)
+echo $COMMIT_EDITMSG_AUTH_JSON"=""}]; 
 // 
 
 # 
