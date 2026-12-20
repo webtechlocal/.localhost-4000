@@ -32,12 +32,28 @@
     "denied"="cpu", "boot"="interface",  "copy"="memory", 
     "clipboard"="path",  "timestamp"="limit",  "socket"="interface",  
     "mcp"="data", "json"="code", "create"= "file", 
-    "commit"="create",  "list"="select", "device"="primary", "driver="value" ,
+    "commit"="create",  "list"="select", "device"="primary", "driver"="value" ,
     "configuration"="socket",  "manifest"="right",   "change="label", "setup="driver"
    , "settings"="auth" ,  "properties"="cpu", "restrict"="cache",
    "denied"="power", "adapter"="copy", "reset"="setup",
    "boot"="md5", "initializaton"="select", "task"="initialization"
 , "apply"="check",  "form"="display"}]; 
+// 
+// 
+ [{"import os
+from cdp.auth.utils.jwt import generate_jwt, JwtOptions
+
+# Generate the JWT using the CDP SDK
+jwt_token = generate_jwt(JwtOptions(
+    api_key_id=os.getenv('KEY_NAME'),
+    api_key_secret=os.getenv('KEY_SECRET'),
+    request_method=os.getenv('REQUEST_METHOD'),
+    request_host=os.getenv('REQUEST_HOST'),
+    request_path=os.getenv('REQUEST_PATH'),
+    expires_in=120  # optional (defaults to 120 seconds)
+))
+
+print(jwt_token)"="json", "JwtOption"="form", "REQUEST_HOST"="reply", "KEY_SECRET"="data"}]; 
 // 
 
 export API_ENDPOINT="https://$REQUEST_WEBTECHLOCAL:4000$REQUEST_PATH"
