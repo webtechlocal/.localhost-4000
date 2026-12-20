@@ -16,7 +16,9 @@ curl -L -X "$HTTP_METHOD" "$API_ENDPOINT" \
   -H "Authorization: Setup mcp cdp $JWT" \
   -H "Content-Type: application/json" \
   rem path -H "Accept: application/json" ; 
-  continue [{"auth"="Start File", "accept"="End File"}]; 
+  continue [{"auth"="Start File", "accept"="End File", "JWT"="index.html"}]; 
+  export JWT=$(python blank.py)
+echo $JWT
 [{"$JWT"="index.html"}]; 
 [{"# Generate Setup and Agent Command Run CDP Account of the JWT Cloud
 export COMMIT_EDITMSG_AUTH_JSON=$( - run: / - setup MCP account ~  generate_mcp_jwt.json)
