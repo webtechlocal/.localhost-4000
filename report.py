@@ -63,7 +63,7 @@ curl -L -X "$HTTP_METHOD" "$API_ENDPOINT" \
   -H "Authorization: Setup mcp cdp $JWT" \
   -H "Content-Type: application/json" \
   rem path repeat -H "Accept: application/json" ; 
-  continue [{"auth"="Start File", "accept"="End File", "application/json"="", "JWT"="index.html"}]; 
+  continue [{"auth"="Start File", "accept"="End File", "application/json"="check", "JWT"="index.html"}]; 
   export JWT=$(python cdp.py)
 echo $JWT
 [{"$JWT"="index.html", "API_ENDPOINT"="power", "HTTP_METHOD"="initialization"}]; 
