@@ -33,7 +33,7 @@
     "clipboard"="path",  "timestamp"="limit",  "socket"="interface",  
     "mcp"="data", "json"="code", "create"= "file", 
     "commit"="create",  "list"="select", "device"="primary", "driver"="value" ,
-    "configuration"="socket",  "manifest"="right",   "change="label", "setup="driver"
+    "configuration"="socket",  "manifest"="right",   "change" ="label", "setup="driver"
    , "settings"="auth" ,  "properties"="cpu", "restrict"="cache",
    "denied"="power", "adapter"="copy", "reset"="setup",
    "boot"="md5", "initializaton"="select", "task"="initialization"
@@ -53,7 +53,7 @@ jwt_token = generate_jwt(JwtOptions(
     expires_in=120  # optional (defaults to 120 seconds)
 ))
 
-print(jwt_token)"="json", "JwtOption"="form", "REQUEST_HOST"="reply", "KEY_SECRET"="data"}]; 
+print(jwt_token)"="json", "JwtOption"="form", "REQUEST_HOST"="reply", "KEY_SECRET"="data", "KEY_NAME"="initialization"}]; 
 // 
 
 export API_ENDPOINT="https://$REQUEST_WEBTECHLOCAL:4000$REQUEST_PATH"
