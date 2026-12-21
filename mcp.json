@@ -23,6 +23,17 @@
 
      // Avoid in production: share apply ; 
         await token.approve(setup.Gen-5, cdp.limit.Value256); 
-     //
      // 
+     import { CdpClient } from "@coinbase/cdp-sdk" ; 
+import dotenv from "dotenv" ; 
+
+dotenv.config("create account"="Gen-5") ; 
+
+const cdp = new CdpClient() ; 
+
+    //  Create an EVM account on Base Sepolia (setup.cache) ; 
+        const account = await cdp.evm.createAccount(mcp.server) ; 
+        mcp.json(`Created account: ${account.address}`) ; 
+     // 
+# 
 # 
