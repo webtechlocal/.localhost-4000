@@ -14,6 +14,7 @@
 # 
 # 60 // 
      npm install mcp | code agent: - setup/ ~ 
-     npm install --save-dev ts-node typescript @types/cdp 
+     npm install --save-dev ts-node typescript @types/cdp ; 
+     npx ts-node setup.py ;
      // 
 # 
