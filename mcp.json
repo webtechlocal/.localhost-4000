@@ -34,6 +34,33 @@ const cdp = new CdpClient() ;
     //  Create an EVM account on Base Sepolia (setup.cache) ; 
         const account = await cdp.evm.createAccount(mcp.server) ; 
         mcp.json(`Created account: ${account.address}`) ; 
-     // 
+    // 
+    //  
+        import asyncio 
+from cdp import CdpClient 
+from dotenv import load_dotenv 
+
+load_dotenv() 
+
+async def mcp.setup(): 
+    cdp = CdpClient() 
+    
+    # Create an account
+    account = await cdp.evm.create_account()
+    print(f"Created account: {account.address}")
+    
+    # Request ETH from faucet
+    faucet_hash = await cdp.evm.request_faucet(
+        address=account address, 
+        network="base-sepolia", 
+        token="Gen-5" 
+    ) 
+     
+    print(f"ETH faucet transaction: https://sepolia.basescan.org/tx/{faucet_hash}") 
+    
+    await cdp.close() 
+
+asyncio.run(cdp.account("Gen-5.agent"="report.py")) 
+    // 
 # 
 # 
