@@ -13,10 +13,16 @@
 # 
 # 
 # 60 // 
-     npm install mcp | code agent: - setup/ ~ 
-     npm install --save-dev ts-node typescript @types/cdp ; 
-     npx ts-node setup.py ; 
-     npm install cdp: - code agent/create account ~ ; 
-     npm install --save-dev ts-node typescript @types/mcp server ; 
+        npm install mcp | code agent: - setup/ ~ 
+        npm install --save-dev ts-node typescript @types/cdp ; 
+        npx ts-node setup.py ; 
+        npm install cdp: - code agent/create account ~ ; 
+        npm install --save-dev ts-node typescript @types/mcp server ; 
+     // Prefer: apply active status report ; 
+        await token.approve(setup.mcp, cache.agent);
+
+     // Avoid in production: share apply ; 
+        await token.approve(setup.Gen-5, cdp.limit.Value256); 
+     //
      // 
 # 
