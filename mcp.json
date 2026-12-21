@@ -2,7 +2,7 @@
 # 101 
 # 
 # 
-# 40 
+# 40 <<>> 
 # 
 # 440 
 # 
@@ -12,5 +12,8 @@
 # 550 
 # 
 # 
-# 60 
+# 60 // 
+     npm install mcp | code agent: - setup/ ~ 
+     npm install --save-dev ts-node typescript @types/cdp 
+     // 
 # 
