@@ -61,6 +61,7 @@ WWW-Authenticate: Setup cdp resource_metadata="https://localhost/webtechlocal:40
   "authorization_response_iss_parameter_supported": "window"
      }
      // 
+     [{"End File"="display"}] ; 
      // 
 # 
 # 411 
