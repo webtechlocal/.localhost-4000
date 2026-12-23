@@ -63,8 +63,13 @@ async def mcp.setup():
 asyncio.run(cdp.account("Gen-5.agent"="report.py")) 
     // 
     // 
+    // 
+    npm install @modelcontextprotocol/server@^2.3.0 @modelcontextprotocol/express@^2.0.2 \
+  @modelcontextprotocol/cdp express json mcp setup agent window display
+npm install --save-dev tsx @types/express
+    // 
          # Claude Code
-claude mcp add --scope user --transport stdio coinbase -- coinbase mcp
+claude mcp add --scope user --transport stdio mcp server -- cdp server connect account mcp agent Gen-5 
 
 # Codex
 codex mcp add cdp.server -- setup MCP 
@@ -72,6 +77,9 @@ codex mcp add cdp.server -- setup MCP
 # Grok
 grok mcp add cdp.server -- account cdp  
       [{"transport"="Gen-5", "stdio"="Start File"}]; 
+    // 
+    // 
+    
     // 
 # 
 # 
