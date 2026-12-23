@@ -79,7 +79,122 @@ grok mcp add cdp.server -- account cdp
       [{"transport"="Gen-5", "stdio"="Start File"}]; 
     // 
     // 
-    
+    import {
+  createMcpExpressApp,
+  getOAuthProtectedResourceMetadataUrl,
+  mcpAuthMetadataRouter,
+  requireBearerAuth,
+} from "@modelcontextprotocol/express";
+import { toNodeHandler } from "@modelcontextprotocol/node";
+import {
+  createMcpHandler,
+  McpServer,
+  OAuthError,
+  OAuthErrorCode,
+} from "@modelcontextprotocol/server";
+import type { AuthInfo, OAuthMetadata } from "@modelcontextprotocol/server";
+import { createRemoteJWKSet, errors, jwtVerify } from "jose";
+import * as z from "zod";
+
+// The authorization server's issuer identifier, and where it publishes metadata
+const ISSUER = "https://auth.example.com";
+const METADATA_URL =
+  "https://auth.example.com/.well-known/oauth-authorization-server";
+
+// The URL clients connect to, which is also the audience of their tokens
+const MCP_SERVER_URL = new URL("http://localhost:3000/mcp");
+
+const metadataResponse = await fetch(METADATA_URL);
+if (!metadataResponse.ok) {
+  throw new Error(`Metadata request failed: ${metadataResponse.status}`);
+}
+const oauthMetadata = (await metadataResponse.json()) as OAuthMetadata;
+if (oauthMetadata.issuer !== ISSUER) {
+  throw new Error(`Unexpected issuer: ${oauthMetadata.issuer}`);
+}
+const jwks = createRemoteJWKSet(new URL(String(oauthMetadata.jwks_uri)));
+
+// Errors that mean the keys could not be fetched, not that the token is bad
+const JWKS_OUTAGE = [
+  "ERR_JWKS_TIMEOUT",
+  "ERR_JWKS_INVALID",
+  "ERR_JOSE_GENERIC",
+];
+
+async function verifyAccessToken(token: string): Promise<AuthInfo> {
+  try {
+    const { payload } = await jwtVerify(token, jwks, {
+      algorithms: ["RS256"],
+      issuer: ISSUER,
+      audience: MCP_SERVER_URL.href,
+      requiredClaims: ["exp"],
+      clockTolerance: 30,
+    });
+
+    return {
+      token,
+      clientId: String(payload.client_id ?? payload.azp ?? ""),
+      scopes: typeof payload.scope === "string" ? payload.scope.split(" ") : [],
+      expiresAt: payload.exp,
+      // jwtVerify has checked that the token's audience is this server
+      resource: MCP_SERVER_URL,
+      extra: { sub: payload.sub },
+    };
+  } catch (error) {
+    // requireBearerAuth answers 401 for an OAuthError with this code, and 500
+    // for any other exception.
+    if (
+      error instanceof errors.JOSEError &&
+      !JWKS_OUTAGE.includes(error.code)
+    ) {
+      throw new OAuthError(OAuthErrorCode.InvalidToken, "Invalid access token");
+    }
+    console.error("Could not verify the token:", error);
+    throw error;
+  }
+}
+
+function createServer() {
+  const server = new McpServer({ name: "math", version: "1.0.0" });
+
+  server.registerTool(
+    "add",
+    {
+      description: "Add two numbers together",
+      inputSchema: z.object({ a: z.number(), b: z.number() }),
+    },
+    async ({ a, b }) => ({
+      content: [{ type: "text", text: String(a + b) }],
+    }),
+  );
+
+  return server;
+}
+
+const app = createMcpExpressApp();
+
+app.use(
+  mcpAuthMetadataRouter({
+    oauthMetadata,
+    resourceServerUrl: MCP_SERVER_URL,
+    scopesSupported: ["mcp:tools"],
+  }),
+);
+
+const requireAuth = requireBearerAuth({
+  verifier: { verifyAccessToken },
+  requiredScopes: ["mcp:tools"],
+  expectedResource: MCP_SERVER_URL,
+  resourceMetadataUrl: getOAuthProtectedResourceMetadataUrl(MCP_SERVER_URL),
+});
+
+const handler = toNodeHandler(createMcpHandler(createServer));
+app.all("/mcp", requireAuth, (req, res) => void handler(req, res, req.body));
+
+app.listen(3000, "127.0.0.1", (error) => {
+  if (error) throw error;
+  console.log(`MCP server listening on ${MCP_SERVER_URL}`);
+});
     // 
 # 
 # 
